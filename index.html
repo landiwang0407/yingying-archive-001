@@ -9,15 +9,21 @@
     <meta name="robots" content="noindex,nofollow" />
     <meta name="referrer" content="no-referrer" />
     <title>YINGYING — ARCHIVE 001 · 樱樱的冬日私人艺术展</title>
-    <link rel="stylesheet" href="style.css?v=2" />
+    <link rel="stylesheet" href="style.css?v=r02-25" />
     <link rel="icon" href="data:," />
   </head>
   <body>
-    <div id="light"></div>
+    <canvas id="light" aria-hidden="true"></canvas>
     <div class="cosmos"><canvas id="veil"></canvas></div>
     <canvas id="sky"></canvas>
     <header>
-      <b>✳︎　YINGYING <small>／ ARCHIVE 001</small></b
+      <b
+        ><svg class="mark" viewBox="-13 -13 26 26" aria-hidden="true">
+          <path
+            d="M0-12V12M-10.4-6l20.8 12M-10.4 6l20.8-12M-3-9l3 3 3-3M-3 9l3-3 3 3M6.3-7.2L5.2-3l4.1 1.1M6.3 7.2L5.2 3l4.1-1.1M-6.3-7.2L-5.2-3l-4.1 1.1M-6.3 7.2L-5.2 3l-4.1-1.1"
+          />
+        </svg>
+        YINGYING <small>／ ARCHIVE 001</small></b
       ><button id="sound">◖ 声音 关</button><button id="menu">目录　☰</button>
     </header>
     <main>
@@ -25,24 +31,26 @@
       <h1>Winter<br /><i>Warmth</i></h1>
       <p id="copy">樱樱，你有一份来自岚岚的圣诞礼物。</p>
     </main>
-    <div id="stage"><span id="load">正在点亮星光 …</span></div>
+    <div id="stage" aria-label="可以拖动和缩放的圣诞展品">
+      <span id="load">正在系好最后一条丝带 …</span>
+    </div>
     <section>
       <div id="extra"></div>
-      <button id="act">轻触开启　✧</button>
-      <div id="tip">按住礼盒，打开属于你的冬日宇宙</div>
+      <button id="act">打开礼盒　✧</button>
+      <div id="tip" role="status">轻触丝带，看看谁藏在里面</div>
     </section>
     <button id="reset">恢复全景　⊖</button>
     <footer>
       <span>APRICITY　×　樱樱</span>
       <div id="line"></div>
       <button id="prev" aria-label="上一件">←</button
-      ><span id="count">00 / 05</span
+      ><span id="count">00 / 06</span
       ><button id="next" aria-label="下一件">→</button>
     </footer>
     <dialog>
       <button id="close" aria-label="关闭">×</button>
       <article></article>
     </dialog>
-    <script defer src="gallery.js?v=2"></script>
+    <script defer src="gallery.js?v=r02-25"></script>
   </body>
 </html>

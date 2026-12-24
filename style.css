@@ -181,6 +181,9 @@ section button,
   cursor: grab;
 }
 #stage canvas {
+  /* CSS 尺寸跟随舞台，画布像素数单独随屏幕密度调整。 */
+  width: 100%;
+  height: 100%;
   display: block;
 }
 #load {

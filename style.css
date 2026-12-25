@@ -797,3 +797,10 @@ article img {
     padding-top: 10px;
   }
 }
+#music .transport:has(#play[hidden]) {
+  justify-content: center;
+}
+#music #play[hidden] + #mute {
+  width: auto;
+  padding: 0 22px;
+}

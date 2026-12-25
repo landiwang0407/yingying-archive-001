@@ -804,3 +804,43 @@ article img {
   width: auto;
   padding: 0 22px;
 }
+
+body[data-page="7"] {
+  --ink: #fff7e4;
+  --weak: #f3dfbd;
+  --accent: #ffda96;
+  --wash: #04323584;
+}
+[data-page="7"] h1 {
+  font-size: min(7.35vw, 12vh);
+}
+[data-page="7"] h1 i {
+  font-size: 0.89em;
+  margin-left: 0.3em;
+  color: #ffdfa0;
+}
+[data-page="7"] #act {
+  background: #ffe6b8;
+  color: #173c37;
+}
+body.memory-focus main,
+body.memory-focus #extra {
+  opacity: 0;
+  visibility: hidden;
+}
+body.memory-focus section {
+  align-items: center;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 10%;
+  white-space: nowrap;
+}
+@media (max-aspect-ratio: 1/1) {
+  [data-page="7"] h1 {
+    font-size: min(8.1vw, 6.8vh);
+  }
+  [data-page="7"] h1 i {
+    margin-left: 0;
+    font-size: 1em;
+  }
+}

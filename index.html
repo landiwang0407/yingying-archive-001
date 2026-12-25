@@ -8,8 +8,12 @@
     />
     <meta name="robots" content="noindex,nofollow" />
     <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="media-src blob: data:; connect-src 'self' blob: data:"
+    />
     <title>YINGYING — ARCHIVE 001 · 樱樱的冬日私人艺术展</title>
-    <link rel="stylesheet" href="style.css?v=r02-25" />
+    <link rel="stylesheet" href="style.css?v=r03-01" />
     <link rel="icon" href="data:," />
   </head>
   <body>
@@ -24,7 +28,9 @@
           />
         </svg>
         YINGYING <small>／ ARCHIVE 001</small></b
-      ><button id="sound">◖ 声音 关</button><button id="menu">目录　☰</button>
+      ><button id="sound" aria-haspopup="dialog" aria-controls="music">
+        ♫　选音乐</button
+      ><button id="menu">目录　☰</button>
     </header>
     <main>
       <div id="tag">CHRISTMAS　 /　2026</div>
@@ -51,6 +57,64 @@
       <button id="close" aria-label="关闭">×</button>
       <article></article>
     </dialog>
-    <script defer src="gallery.js?v=r02-25"></script>
+    <audio id="track" preload="auto" playsinline></audio>
+    <dialog id="music" aria-labelledby="musicTitle">
+      <button id="musicClose" aria-label="关闭音乐面板">×</button>
+      <small>YINGYING　 /　 SIDE A</small>
+      <h2 id="musicTitle">Only <i>You</i></h2>
+      <div class="dedication">
+        <span>点给樱樱的歌</span>
+        <strong>人鱼的眼泪</strong>
+        <span>EXO　·　中文版</span>
+      </div>
+      <nav aria-label="在音乐平台查看原曲">
+        <a
+          target="_blank"
+          rel="noreferrer noopener"
+          href="https://www.kugou.com/mixsong/2311phfe.html"
+          >酷狗音乐 ↗</a
+        >
+        <a
+          target="_blank"
+          rel="noreferrer noopener"
+          href="https://music.apple.com/us/song/854908275"
+          >Apple Music ↗</a
+        >
+      </nav>
+      <div id="player">
+        <small>本机唱片</small>
+        <div id="song" dir="auto"></div>
+        <div id="progress" hidden>
+          <span id="elapsed"></span>
+          <input
+            aria-label="播放进度"
+            type="range"
+            id="seek"
+            min="0"
+            step="0.1"
+          />
+          <span id="length"></span>
+        </div>
+        <input
+          id="file"
+          type="file"
+          hidden
+          accept=".mp3,.m4a,.wav,.aac,.ogg,.opus,.flac,.mp4,audio/*"
+        />
+        <div class="transport">
+          <button id="play">选择本机歌曲</button>
+          <button id="mute">静音</button>
+          <button id="loop">循环开</button>
+        </div>
+        <div id="volume"></div>
+        <div id="library" hidden>
+          <button id="choose">换歌</button>
+          <button id="remember">在此浏览器记住</button>
+          <button id="forget">移除</button>
+        </div>
+        <div id="status" role="status"></div>
+      </div>
+    </dialog>
+    <script defer src="gallery.js?v=r03-01"></script>
   </body>
 </html>

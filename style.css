@@ -672,3 +672,128 @@ article img {
     min-height: 34px;
   }
 }
+
+/* 唱片内页与展签共用纸色和字体，播放控件独立于目录和信件。 */
+#music {
+  width: min(435px, 94vw);
+  max-height: 91vh;
+  max-height: calc(95dvh - var(--head) - var(--safe));
+  padding: 34px clamp(23px, 6.5vw, 42px) 30px;
+  background:
+    radial-gradient(ellipse at 98% 0%, #f4d7e0, transparent 57%), #fff9ee;
+  text-align: center;
+  font-size: 14px;
+}
+#musicClose {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  font-size: 26px;
+}
+#music small {
+  font-size: 10px;
+  letter-spacing: 0.24em;
+}
+#musicTitle {
+  font:
+    400 clamp(40px, 7.5vh, 63px) / 1 B,
+    serif;
+  margin: 12px 0 20px;
+  letter-spacing: -0.07em;
+}
+#musicTitle i {
+  color: var(--accent);
+}
+.dedication {
+  display: grid;
+  gap: 6px;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+}
+.dedication strong {
+  font:
+    500 22px/1.35 "Songti SC",
+    serif;
+}
+#music nav,
+.transport,
+#library:not([hidden]),
+#progress:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+#music nav {
+  justify-content: center;
+  gap: 24px;
+  margin: 2px 0 6px;
+}
+#music a {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  text-underline-offset: 4px;
+}
+#player {
+  border-top: 1px solid #8f583838;
+  padding-top: 16px;
+}
+#song {
+  line-height: 1.6;
+  margin: 4px 0 9px;
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#progress {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  margin-top: -9px;
+}
+#music input[type="range"] {
+  flex: 1;
+  min-width: 44px;
+  width: auto;
+}
+#music button:not(#musicClose) {
+  font-size: 13px;
+  line-height: 1.4;
+  letter-spacing: 0.03em;
+}
+#music #play {
+  background: #722741;
+  color: #fff9ef;
+  padding: 0 14px;
+  border-radius: 23px;
+  flex: 1;
+}
+#mute,
+#loop {
+  width: 58px;
+}
+#music .volume {
+  margin-top: 5px;
+}
+#status {
+  line-height: 1.75;
+  font-size: 12px;
+  color: #763853;
+  margin-top: 5px;
+}
+#library {
+  border-top: 1px solid #8f583833;
+}
+@media (max-height: 740px) {
+  #music {
+    padding-block: 26px 22px;
+  }
+  #musicTitle {
+    font-size: 42px;
+    margin: 6px 0 14px;
+  }
+  #player {
+    padding-top: 10px;
+  }
+}
